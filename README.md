@@ -9,7 +9,7 @@
 
 
 ## 🎓 Education & Experience
-* **SSAFY (Samsung Software Academy For Youth)** | Java 비전공 과정 (2026.01 ~ 진행 중)
+* **SSAFY (Samsung Software Academy For Youth)** | Java 비전공 과정 (2026.01 ~ 2026.12)
 * **이젠컴퓨터아카데미** | UI/UX 과정 수료 (2024.08 ~ 2025.01)
 * **가천대학교** | 글로벌경영학과 / 소프트웨어학과 학사 졸업 (2019.03 ~ 2025.08)
 
